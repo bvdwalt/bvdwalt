@@ -60,9 +60,9 @@
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bvdwalt&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" height="160" />
+  <img src="https://github-stats-extended.vercel.app/api?username=bvdwalt&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" height="160" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bvdwalt&layout=compact&theme=default&hide_border=true" alt="Top Languages" height="160" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=bvdwalt&layout=compact&theme=default&hide_border=true" alt="Top Languages" height="160" />
 </p>
 
 <p align="center">
