@@ -73,12 +73,14 @@
 
 ## Featured Projects
 
-- [**fennec**](https://github.com/jigsmiths/fennec) (Swift): a fast, keyboard-driven file browser for macOS
-- [**packrat**](https://github.com/jigsmiths/packrat) (Rust): clipboard history in the macOS menu bar, encrypted at rest (early development)
-- [**brw**](https://github.com/jigsmiths/brw) (Go): a fast, Homebrew-compatible package client
-- [**zwoop**](https://github.com/Zwoop-Labs/zwoop): browser-only P2P file transfer, a single binary with no accounts
-- [**palimpsest**](https://github.com/bvdwalt/palimpsest) (Go, Svelte): self-hosted notes with full-text search and revision history
-- [**spotter**](https://github.com/bvdwalt/spotter) (Go): a lightweight live map of nearby aircraft and ships
+| Project | About | Latest | Stars |
+| --- | --- | --- | --- |
+| [**fennec**](https://github.com/jigsmiths/fennec) | A fast, keyboard-driven file browser for macOS (Swift) | ![Latest release](https://img.shields.io/github/v/release/jigsmiths/fennec?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/jigsmiths/fennec?style=flat&label=) |
+| [**packrat**](https://github.com/jigsmiths/packrat) | Clipboard history in the macOS menu bar, encrypted at rest (Rust, early development) | ![Latest release](https://img.shields.io/github/v/release/jigsmiths/packrat?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/jigsmiths/packrat?style=flat&label=) |
+| [**brw**](https://github.com/jigsmiths/brw) | A fast, Homebrew-compatible package client (Go) | ![Latest release](https://img.shields.io/github/v/release/jigsmiths/brw?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/jigsmiths/brw?style=flat&label=) |
+| [**zwoop**](https://github.com/Zwoop-Labs/zwoop) | Browser-only P2P file transfer, a single binary with no accounts | ![Latest release](https://img.shields.io/github/v/release/Zwoop-Labs/zwoop?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/Zwoop-Labs/zwoop?style=flat&label=) |
+| [**palimpsest**](https://github.com/bvdwalt/palimpsest) | Self-hosted notes with full-text search and revision history (Go, Svelte) | ![Latest release](https://img.shields.io/github/v/release/bvdwalt/palimpsest?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/bvdwalt/palimpsest?style=flat&label=) |
+| [**spotter**](https://github.com/bvdwalt/spotter) | A lightweight live map of nearby aircraft and ships (Go) | ![Latest release](https://img.shields.io/github/v/release/bvdwalt/spotter?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/bvdwalt/spotter?style=flat&label=) |
 
 More small tools at [jigsmiths](https://github.com/jigsmiths).
 
