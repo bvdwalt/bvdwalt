@@ -73,17 +73,14 @@
 
 ## Featured Projects
 
-<!-- Pin additional repos via GitHub Settings → Customize your profile if needed -->
+- [**fennec**](https://github.com/jigsmiths/fennec) (Swift): a fast, keyboard-driven file browser for macOS
+- [**packrat**](https://github.com/jigsmiths/packrat) (Rust): clipboard history in the macOS menu bar, encrypted at rest (early development)
+- [**brw**](https://github.com/jigsmiths/brw) (Go): a fast, Homebrew-compatible package client
+- [**zwoop**](https://github.com/Zwoop-Labs/zwoop): browser-only P2P file transfer, a single binary with no accounts
+- [**palimpsest**](https://github.com/bvdwalt/palimpsest) (Go, Svelte): self-hosted notes with full-text search and revision history
+- [**spotter**](https://github.com/bvdwalt/spotter) (Go): a lightweight live map of nearby aircraft and ships
 
-<p align="center">
-  <a href="https://github.com/Zwoop-Labs/zwoop">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Zwoop-Labs&repo=zwoop&theme=default&hide_border=true" alt="zwoop" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/bvdwalt/clippy">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=bvdwalt&repo=clippy&theme=default&hide_border=true" alt="clippy" />
-  </a>
-</p>
+More small tools at [jigsmiths](https://github.com/jigsmiths).
 
 ---
 
