@@ -60,9 +60,9 @@
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bvdwalt&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" height="160" />
+  <img src="https://github-stats-extended.vercel.app/api?username=bvdwalt&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" height="160" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bvdwalt&layout=compact&theme=default&hide_border=true" alt="Top Languages" height="160" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=bvdwalt&layout=compact&theme=default&hide_border=true" alt="Top Languages" height="160" />
 </p>
 
 <p align="center">
@@ -73,17 +73,16 @@
 
 ## Featured Projects
 
-<!-- Pin additional repos via GitHub Settings → Customize your profile if needed -->
+| Project | About | Latest | Stars |
+| --- | --- | --- | --- |
+| [**fennec**](https://github.com/jigsmiths/fennec) | A fast, keyboard-driven file browser for macOS (Swift) | ![Latest release](https://img.shields.io/github/v/release/jigsmiths/fennec?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/jigsmiths/fennec?style=flat&label=) |
+| [**packrat**](https://github.com/jigsmiths/packrat) | Clipboard history in the macOS menu bar, encrypted at rest (Rust, early development) | ![Latest release](https://img.shields.io/github/v/release/jigsmiths/packrat?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/jigsmiths/packrat?style=flat&label=) |
+| [**brw**](https://github.com/jigsmiths/brw) | A fast, Homebrew-compatible package client (Go) | ![Latest release](https://img.shields.io/github/v/release/jigsmiths/brw?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/jigsmiths/brw?style=flat&label=) |
+| [**zwoop**](https://github.com/Zwoop-Labs/zwoop) | Browser-only P2P file transfer, a single binary with no accounts | ![Latest release](https://img.shields.io/github/v/release/Zwoop-Labs/zwoop?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/Zwoop-Labs/zwoop?style=flat&label=) |
+| [**palimpsest**](https://github.com/bvdwalt/palimpsest) | Self-hosted notes with full-text search and revision history (Go, Svelte) | ![Latest release](https://img.shields.io/github/v/release/bvdwalt/palimpsest?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/bvdwalt/palimpsest?style=flat&label=) |
+| [**spotter**](https://github.com/bvdwalt/spotter) | A lightweight live map of nearby aircraft and ships (Go) | ![Latest release](https://img.shields.io/github/v/release/bvdwalt/spotter?style=flat&label=) | ![Stars](https://img.shields.io/github/stars/bvdwalt/spotter?style=flat&label=) |
 
-<p align="center">
-  <a href="https://github.com/Zwoop-Labs/zwoop">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Zwoop-Labs&repo=zwoop&theme=default&hide_border=true" alt="zwoop" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/bvdwalt/clippy">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=bvdwalt&repo=clippy&theme=default&hide_border=true" alt="clippy" />
-  </a>
-</p>
+More small tools at [jigsmiths](https://github.com/jigsmiths).
 
 ---
 
